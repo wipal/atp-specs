@@ -1,0 +1,6 @@
+ide: claude-code
+configured_date: '2025-11-23T05:50:42.845Z'
+last_updated: '2025-11-23T05:50:42.845Z'
+configuration:
+  subagentChoices: null
+  installLocation: null

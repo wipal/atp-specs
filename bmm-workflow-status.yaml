@@ -1,0 +1,159 @@
+# BMad Method Workflow Status - ATPost Project
+# Generated: 2025-11-23T05:50:42.702Z
+# Method: Enterprise BMad Method (Greenfield)
+
+project:
+  name: "ATPost"
+  description: "AI-powered social media content management system"
+  track: "enterprise-bmad-method"
+  field_type: "greenfield"
+  user_name: "wipal"
+  generated: "2025-11-23T05:50:42.702Z"
+
+discovery_workflows:
+  brainstorm_requested: true
+  research_requested: true
+  product_brief_requested: true
+
+workflow_path_file: "{project-root}/.bmad/bmm/workflows/workflow-status/paths/enterprise-greenfield.yaml"
+
+current_phase: 3
+current_workflow: "sprint-planning"
+next_workflow: "DEVELOPMENT_CYCLE"
+next_agent: "sm"
+next_command: "Begin development cycle with story creation and epic context generation"
+
+phases:
+  - phase: 0
+    name: "Discovery (Required)"
+    status: "ready"
+    note: "Analysis phase required for enterprise projects"
+    workflows:
+      - id: "brainstorm-project"
+        name: "Guided Brainstorming"
+        agent: "analyst"
+        command: "brainstorm-project"
+        status: "{project-root}/specs/bmm-brainstorming-session-2025-11-23.md"
+        included_by: "user_choice"
+        order: 1
+
+      - id: "research"
+        name: "Guided Research"
+        agent: "analyst"
+        command: "research"
+        status: "{project-root}/specs/bmm-research-market-2025-11-23.md"
+        included_by: "user_choice"
+        order: 2
+        note: "Highly recommended for enterprise - domain and compliance research"
+
+      - id: "product-brief"
+        name: "Create a Project Brief"
+        agent: "analyst"
+        command: "product-brief"
+        status: "{project-root}/specs/bmm-product-brief-ATPost-2025-11-23.md"
+        included_by: "user_choice"
+        order: 3
+        note: "Recommended for strategic alignment"
+
+  - phase: 1
+    name: "Planning"
+    status: "completed"
+    workflows:
+      - id: "prd"
+        name: "Product Requirements Document"
+        agent: "pm"
+        command: "prd"
+        status: "{project-root}/specs/prd.md"
+        order: 4
+        note: "Enterprise-level requirements with comprehensive compliance, technical architecture, and Vietnamese market specificity"
+
+      - id: "validate-prd"
+        name: "Validate PRD"
+        agent: "pm"
+        command: "validate-prd"
+        status: "COMPLETED - Score: 96/100"
+        order: 5
+        note: "PRD approved with excellent rating - ready for architecture phase"
+
+      - id: "create-design"
+        name: "Create UX Design"
+        agent: "ux-designer"
+        command: "create-design"
+        status: "COMPLETED - Comprehensive UX Design System"
+        order: 6
+        note: "Complete design system with Vietnamese market specialization and Material Design 3.0 foundation"
+
+  - phase: 2
+    name: "Solutioning"
+    status: "in_progress"
+    workflows:
+      - id: "create-architecture"
+        name: "Create Architecture"
+        agent: "architect"
+        command: "create-architecture"
+        status: "{project-root}/specs/architecture.md"
+        order: 7
+        note: "Includes scalability, multi-tenancy, integration architecture - COMPLETED with Flutter mobile choice"
+
+      - id: "test-design"
+        name: "Test Design"
+        agent: "tea"
+        command: "test-design"
+        status: "{project-root}/specs/test-design-system.md"
+        order: 8
+        note: "Enterprise requires testability validation - auto-detects system-level mode - COMPLETED"
+
+      - id: "validate-architecture"
+        name: "Validate Architecture"
+        agent: "architect"
+        command: "validate-architecture"
+        status: "{project-root}/specs/architecture-validation-report.md"
+        order: 9
+        note: "COMPLETED with conditional approval - 3 critical recommendations identified"
+
+      - id: "create-epics-and-stories"
+        name: "Create Epics and Stories"
+        agent: "pm"
+        command: "create-epics-and-stories"
+        status: "{project-root}/specs/epics-and-stories.md"
+        order: 10
+        note: "COMPLETED - 26 stories created across 7 epics covering 105/105 FRs with detailed acceptance criteria"
+
+      - id: "implementation-readiness"
+        name: "Implementation Readiness"
+        agent: "architect"
+        command: "implementation-readiness"
+        status: "{project-root}/specs/implementation-readiness-report-2025-11-30.md"
+        order: 11
+        note: "VALIDATION COMPLETE - CONDITIONALLY READY for implementation with managed risks and phased approach"
+
+  - phase: 3
+    name: "Implementation"
+    status: "ready"
+    workflows:
+      - id: "sprint-planning"
+        name: "Sprint Planning"
+        agent: "sm"
+        command: "sprint-planning"
+        status: "{project-root}/specs/sprint-artifacts/sprint-status.yaml"
+        order: 12
+        note: "Creates sprint plan - enterprise projects may require phased rollout"
+
+completed_workflows: ["brainstorm-project", "research", "product-brief", "prd", "validate-prd", "create-design", "create-architecture", "test-design", "validate-architecture", "create-epics-and-stories", "implementation-readiness", "sprint-planning"]
+blocked_workflows: []
+on_hold_workflows: []
+
+artifacts:
+  discovery: ["{project-root}/specs/bmm-brainstorming-session-2025-11-23.md", "{project-root}/specs/bmm-research-market-2025-11-23.md", "{project-root}/specs/bmm-product-brief-ATPost-2025-11-23.md"]
+  planning: ["{project-root}/specs/prd.md", "{project-root}/specs/ux-design-specification.md", "{project-root}/specs/ux-design-specification-en.md", "{project-root}/specs/meeting-notes/meeting-notes-2025-11-23.md"]
+  solutioning: ["{project-root}/specs/architecture.md", "{project-root}/specs/test-design-system.md", "{project-root}/specs/architecture-validation-report.md", "{project-root}/specs/epics-and-stories.md", "{project-root}/specs/epic-structure-review.md"]
+  implementation: []
+
+statistics:
+  total_workflows: 12
+  completed_workflows: 11
+  pending_workflows: 1
+  current_completion_percentage: 92%
+
+last_updated: "2025-11-30T12:00:00.000Z"
+version: "1.0.0"
